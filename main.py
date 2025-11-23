@@ -3,7 +3,7 @@ import requests
 
 st.set_page_config(layout="wide")
 url = "https://api.nasa.gov/planetary/apod?"\
-      "api_key=IKGmIUnc6t8n9Y32ph0YN5NX6zCd8vlMgvOH9v05"
+      "api_key=<your api_key>"
 response = requests.get(url)
 
 content = response.json()
